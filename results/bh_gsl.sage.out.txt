@@ -1,0 +1,8 @@
+[E1] dA/dv = 32 pi m m'(v): NEC (m' >= 0) => dA >= 0 (area theorem): PASS
+[E2] evaporation: dS_BH = -E/T_H < 0 (NEC-violating flux; area theorem does not apply): PASS
+    2D bosons:  flux pi T^2/12, entropy pi T/6;  fermions: pi T^2/24, pi T/12
+[E3] 2D (s-wave) emission into vacuum: dS_rad = 2E/T_H, dS_tot = +E/T_H > 0 (ratio 2): PASS
+[E4] 4D blackbody: dS_rad = (4/3)E/T_H > |dS_BH|: GSL holds for evaporation into vacuum: PASS
+[E5] hole in a bath at any T_r: dS_tot/dt = sigma T_H^3 (x^4 - 4x^3/3 + 1/3) >= 0, = 0 only at T_r = T_H: PASS
+[E6] per-ell bookkeeping: a common positive factor L/ell preserves the sign of the balance: PASS
+ALL [E] PASS: bh_gsl

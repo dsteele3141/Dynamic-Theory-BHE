@@ -1,0 +1,12 @@
+[A1] rp, rm are roots of Delta: PASS
+[A2] Christodoulou-Ruffini M(A,J,Q)^2 reproduces M^2: PASS
+[A3] first law dM = kappa/(8pi) dA + Omega dJ + Phi dQ: PASS
+[A4] Smarr M = kappa A/4pi + 2 Omega J + Phi Q: PASS
+[A5] kappa -> 0 at extremality: PASS
+[A6] kappa constant over the horizon (stationary KN): PASS
+[A7] T = kappa/2pi in the first law gives S = A/4: PASS
+    T_H(1 Msun) = 6.1701e-08 K ; S/k_B = 1.0490e+77
+[A8] T_H ~ 6.17e-8 K, S ~ 1.05e77 k_B: PASS
+    GW150914 areas (Msun^2 units): initial 107417.3, final 168330.0
+[A9] area theorem satisfied by GW150914 central values: PASS
+ALL [A] PASS: bh_mechanics_laws

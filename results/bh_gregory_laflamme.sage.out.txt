@@ -1,0 +1,23 @@
+[C1] background black string is Ricci flat; linearised dR_MN derived: PASS
+[C2] dR_zz gives a traceless perturbation, dR_rz a first-order constraint: PASS
+[C3] master ODE: r(r-1)(2r-3) b'' + 2(4r-3)(r-2) b' - [k^2 r^2 (2r-3) + 8] b = 0: PASS
+[C3b] dR_rr and dR_thth hold on solutions of the master ODE (dR_tt enters the master ODE): PASS
+[C3c] r = 3/2: indicial roots 0, 3; resonance condition holds identically, both solutions analytic: PASS
+[C4a] first-order system: b' = [(3-2r)a + (5-6r)b]/(2r(r-1)), a'' = [k^2 r^2 a - (2r-1)a' + b']/(r(r-1)): PASS
+[C4c] constraint C conserved along the shooting system (dC/dr = 0) and master LHS = w C/sqrt(q): PASS
+    shoot(k = 0.60) = -2.0107e-02
+    shoot(k = 0.80) = -5.7304e-03
+    shoot(k = 0.90) =  1.8764e-03
+    shoot(k = 1.10) =  2.0045e-02
+    k_GL r_+ = 0.87616   (Gregory-Laflamme 1993: 0.876)
+[C4] static GL threshold derived: k_GL = 0.876 / r_+: PASS
+    k_GL: d = 1e-4: 0.87616515, d = 1e-6: 0.87616041, Rmax = 15: 0.87616055
+[C4b] threshold converged in starting offset and outer radius (to 2e-5): PASS
+    constraint at the first-order start (d = 1e-5): C = 1.44e-07; constrained start (C = 0):
+    k_GL = 0.876160402, 0.876160402, 0.876160402 for d = 1e-4, 1e-5, 1e-6
+[C4d] constrained start C = 0: threshold independent of the offset (to 1e-8): PASS
+    L_crit = pi/k_GL = 3.5856 r_+
+[C5] with tensor Neumann edge data the band 0 < k < k_GL survives; on [0, L] the first mode is unstable iff L > 3.586 r_+: PASS
+    1 Msun: r_+ = 2953 m, e-folding time ~ 1.23e-04 s, growth from 1e-31 to O(1) in ~ 8.79e-03 s
+[C6] illustrative (1 Msun, Omega r_+ = 0.08, seed 1e-31): linear growth to O(1) in ~9 ms < 1 s: PASS
+ALL [C] PASS: bh_gregory_laflamme

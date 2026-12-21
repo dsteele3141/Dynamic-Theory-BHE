@@ -1,0 +1,96 @@
+======================================================================
+cp15_bh_information.sage  (classic problem 15)
+======================================================================
+
+[I1] The paradox, as DT inherits it (units G = c = hbar = k_B = 1)
+  [PASS] first law: dS_BH/dM = 1/T_H
+  S_rad (all of the hole radiated) = 16/3*pi*M0^2  vs S_BH(0) = 4*pi*M0^2
+  [PASS] blackbody: complete evaporation carries coarse-grained S_rad = (4/3) S_BH(0) > 0
+  solar-mass hole: S_0 = 1.049e+77 nats
+  [PASS] solar-mass hole: S_0 ~ 1.05e77 nats (the entropy scale of the paradox)
+  BHE: under Q20 the retained fields are the SM's (plus the graviton), radiated as in GR,
+  so DT has the same semiclassical paradox as GR (Page 2013: ~1.48 for a photon + graviton
+  spectrum with other species heavy, a comparison).
+
+[I2] Unitary evaporation: the Page curve
+  k =  0 radiated qubits: S_Page = 0.0000, min(k, N-k) ln 2 = 0.0000
+  k =  1 radiated qubits: S_Page = 0.6928, min(k, N-k) ln 2 = 0.6931
+  k =  2 radiated qubits: S_Page = 1.3845, min(k, N-k) ln 2 = 1.3863
+  k =  3 radiated qubits: S_Page = 2.0718, min(k, N-k) ln 2 = 2.0794
+  k =  4 radiated qubits: S_Page = 2.7415, min(k, N-k) ln 2 = 2.7726
+  k =  5 radiated qubits: S_Page = 3.3409, min(k, N-k) ln 2 = 3.4657
+  k =  6 radiated qubits: S_Page = 3.6590, min(k, N-k) ln 2 = 4.1589
+  k =  7 radiated qubits: S_Page = 3.3409, min(k, N-k) ln 2 = 3.4657
+  k =  8 radiated qubits: S_Page = 2.7415, min(k, N-k) ln 2 = 2.7726
+  k =  9 radiated qubits: S_Page = 2.0718, min(k, N-k) ln 2 = 2.0794
+  k = 10 radiated qubits: S_Page = 1.3845, min(k, N-k) ln 2 = 1.3863
+  k = 11 radiated qubits: S_Page = 0.6928, min(k, N-k) ln 2 = 0.6931
+  k = 12 radiated qubits: S_Page = 0.0000, min(k, N-k) ln 2 = 0.0000
+  [PASS] Page curve symmetric under k -> N - k (exact)
+  [PASS] Page curve rises then falls, peak at k = N/2 (exact)
+  [PASS] Page curve within 1/2 nat below min(k, N-k) ln 2 (floating-point comparison)
+  [PASS] Page curve returns to 0: final radiation pure
+  10-qubit random pure state: max |S - S_Page| over cuts = 0.0360
+  [PASS] Page formula matches a random 10-qubit pure state at every cut (< 0.05 nat)
+  Page point: S_BH/S_0 = 4/7, M/M_0 = 0.7559
+  [PASS] Page point at S_BH = (4/7) S_0 (blackbody, exact)
+  Page time / lifetime = 1 - (4/7)^(3/2) = 0.5680  (Page 2013: 0.5381 for a photon + graviton
+  spectrum with greybody factors, other species heavy: a comparison, not DT's value)
+  deficit D/S_0 = S_coarse - S(R) at x = 1: 0  (= max(0,(4-7x)/3))
+  deficit D/S_0 = S_coarse - S(R) at x = 4/7: 0  (= max(0,(4-7x)/3))
+  deficit D/S_0 = S_coarse - S(R) at x = 2/7: 2/3  (= max(0,(4-7x)/3))
+  deficit D/S_0 = S_coarse - S(R) at x = 0: 4/3  (= max(0,(4-7x)/3))
+  (Page 1993 eq. 5 information measure; entropy alone does not time a particular message)
+  [PASS] Page time = 0.568 of the lifetime (DT blackbody, constant mass-loss coefficient)
+
+[I3] No escape into the mass axis
+  T_44 = mu k4^2 = 0 -> [
+k4 == 0
+]
+  [PASS] T_44 = 0 with mu != 0 forces k_4 = 0
+  [PASS] then T_a4 = mu k_a k_4 = 0 for every a
+  So the model's null source carries no mass-axis momentum (bh_evaporation [D3]). The emitted
+  quanta are the retained 4D fields of the reduced theory; its Hilbert space has no independent
+  axial label, so no axial storage (a restriction of that space). Edge degrees of freedom other
+  than the retained edge-bound fields are outside it and not treated.
+
+[I4] Late physics: an entanglement bound
+  remaining area fraction at the 3.7e9 g cut (no Q20, LM = 1): ~5.26e-11 of S_0 for a PBH finishing now, ~3.46e-48 for a solar-mass hole
+  [PASS] at the 3.7e9 g cut the remaining area fraction is < 6e-11 of S_0 for a PBH finishing now
+  [PASS] ... and < 1e-47 of S_0 for a solar-mass hole (bounds the cut, not earlier partner emission)
+  compact Planck-mass remnant (hypothesis): Bekenstein 2 pi R E gives 12.57 nats; S_0 (solar mass) = 1.05e+77
+  [PASS] a compact Planck-mass remnant holds ~4 pi nats (Bekenstein, extrapolated), ~8e75 below S_0 of a solar-mass hole
+  So, given the late bound, no entanglement comparable to S_0 can remain with a small final
+  system; the growth of the deficit D after the Page time needs the saturation premise of [I2].
+  (Comparing the remnant with S_0 assumes the task of preserving ~exp(S_0) distinguishable inputs.)
+
+[I5] DT's arrow of time does not demand information loss
+  [PASS] coarse S_rad + S_BH = N ln 2 by construction, non-decreasing (floating point)
+  [PASS] fine-grained S_rad (Page) <= coarse-grained S_rad at every step (floating point)
+  [PASS] blackbody: d[(S_BH + S_rad)/S_0]/d(-x) = 1/3 > 0 (exact; bh_gsl [E4])
+  IF DT's time entropy (dS = dtau, cp3) is this coarse-grained total, it is compatible with the
+  unitary Page curve, so DT's thermodynamics does not force non-unitary evolution. (Compatibility
+  only: the naive sum S_BH + S_rad,fine falls late; which entropy belongs to a causal horizon is
+  not decided here.)
+
+[I6] DT's Einstein term per ell is GR's on any product: a conditional Page model
+  [PASS] R_5 = R_4 for a diagonal x4-independent 4D family x mass axis (g44 = -1)
+  [PASS] R_5 = R_4 for a non-diagonal family (t-r and t-phi cross terms) x mass axis
+  (General case: for g_ab(x) + (-dz^2) the connection splits, so R_5 = R_4 off shell.) The
+  Einstein term per ell is GR's on every product geometry, smooth replica regulators included.
+  Given the premise (GR's reduced quantum theory, state, saddles and leading branches, one
+  matter sector per ell), the island minimum is a CONDITIONAL Page model; a common weight
+  on both branches leaves the crossing at x = 4/7.
+  island Page curve min((4/3)(1-x), x) S_0 peaks at 4/7 S_0
+  [PASS] island Page curve peaks at x = 4/7 with S_rad = (4/7) S_0, then follows S_BH down to 0
+
+======================================================================
+SUMMARY: DT does not solve the information paradox; under the semiclassical inputs it
+inherits GR's. Each of three escapes is closed under a stated condition: the mass axis (no
+independent axial label in the reduced Hilbert space), late physics (an entanglement bound,
+given a late state space bounded by S_BH(M_end)) and a thermodynamic demand for loss (IF DT's
+time entropy is the coarse total, it is compatible with unitarity). With the saturation premise
+the deficit D = S_coarse - S(R) grows after the Page time. Its Einstein term per ell is GR's, so
+under the replica premise the island minimum gives a conditional Page model (turnover at 0.57
+of the life for a constant mass-loss coefficient).
+======================================================================

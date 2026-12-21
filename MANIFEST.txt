@@ -1,0 +1,11 @@
+# file                                       checks status    sha256
+# 9 files, 61 Sage checks
+code/lean/AxiomCheck.lean                       -  passed    cd9e5ae197da67de890c4d5ce6615bb3d6ca52bbd5fa870a071124ab85a95293
+code/lean/BHE_BlackHoleThermo.lean              -  compiled  41b94176775ef66487981a62dc4ad0d49b3c9095781b160ba14da2f1511152c8
+code/lean/CP15_BHInformation.lean               -  compiled  df3d9bd036504f07c0223b0582f8538a4f39c68b2906927e597e0e0948fb73fe
+code/sage/bh_evaporation.sage                   6  passed    f68d70bccd5274900181b88f7d6c818b4ebc3a1c47299266b06e2dd1b8cb7883
+code/sage/bh_gregory_laflamme.sage             12  passed    1ac84e9b471291909b9f6ff2465f64a5bf89afe47c0158d17750a5e1cef242ae
+code/sage/bh_gsl.sage                           6  passed    c3605d656398025eafe1759c4c549bf5e6e11afc00c58129f8154627ddf2326b
+code/sage/bh_hawking_routes.sage                7  passed    d637ab450f8eb0472f45fa68b1a3578e88488070510dcfb5859bacd0d98d5725
+code/sage/bh_mechanics_laws.sage                9  passed    56f34a58c6816d3c4b3e8168971d725842454c31f144412d8459f0d57ee232d7
+code/sage/cp15_bh_information.sage             21  passed    0d1ea61e61bc240db3676c0e1506b227de607154e180244786a09285b0eafa0e

@@ -1,0 +1,11 @@
+    nonzero G_MN: {(0, 0): 2*diff(m(v), v)/r^2}
+[D1] Vaidya black string: only G_vv = 2 m'(v)/r^2; G_a4 = 0, G_44 = 0: PASS
+[D2] K_ab = 0 on every slice x4 = const during evaporation (u4 = 0 kept): PASS
+[D3] a sole null source (the ingoing Vaidya flux, mu != 0) has k_4 = 0: PASS
+[D4] contracted Bianchi: div G = 0 (local identity; the Bondi balance at infinity is an adiabatic input): PASS
+     => the hole's mass parameter falls by an energy flux on the surface, in a geometry that
+        keeps the selected-case restriction (an existence example, not a measured velocity).
+     truncated DT: no partners. Relaxed, LM = 1 benchmark: k_B T_H = 2.9 TeV at 3.65e+09 g, ~20 s before the end
+[D5] retained fields = SM + graviton (truncation); relaxed: benchmark ~20 s before the end (Carr eq. 3.6): PASS
+[D6] assigned standing-mode profile: x4-averaged T_a4 = 0, local T_a4 != 0 (illustration): PASS
+ALL [D] PASS: bh_evaporation
