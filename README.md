@@ -7,8 +7,7 @@ checked in the SageMath scripts here, and selected mathematical statements are p
 The Supplementary Materials' code index maps each check block, by tag such as `[C4d]` or `[I2]`,
 to the files here.
 
-**Status: pre-publication.** The code is public for review. The release cited by the paper will be
-tagged at publication.
+**Status:** release `v1` is the version cited by the paper.
 
 ## Contents
 
@@ -57,7 +56,7 @@ reports only Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.
 
 ## Last full run
 
-21 December 2026, Linux (WSL2), SageMath 10.9 (NumPy 2.4.6, SciPy 1.17.1) and Lean `v4.34.1`,
+27 December 2026, Linux (WSL2), SageMath 10.9 (NumPy 2.4.6, SciPy 1.17.1) and Lean `v4.34.1`,
 after three rounds of external review: a complete fresh run with `JOBS=3 bash run_all.sh --lean`
 passed 9 of 9: 6 Sage scripts with 61 checks (9 + 7 + 12 + 6 + 6 in the black hole scripts, 21 in
 `cp15_bh_information`), both Lean modules with no diagnostics, and the axiom audit, 61 theorems and definitions (the 50 theorems among them)
