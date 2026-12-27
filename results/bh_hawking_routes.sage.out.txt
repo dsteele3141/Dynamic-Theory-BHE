@@ -12,6 +12,6 @@
      water-density cut  m_1 bound 4.00e+17 GeV: equality scale M_BH = 2.64e-05 g, remaining life Planckian (formula not applicable)
      solar mass: m_1 / k_B T_H > 5.454e+23  (suppression exp(-that))
 [B6] truncated DT: no partner channel among the retained fields. Relaxed (conditional benchmark):
-     k_B T_H reaches the LM = 1 bound at ~3.65e9 g, ~20 s before the end (Carr eq. 3.6); rows
-     after LM = 1 assume DT-YM's bulk counterterm; Planckian for the water-density cut: PASS
+     k_B T_H reaches the LM = 1 bound at ~3.65e9 g, ~20 s before the end (Carr eq. 3.6); every
+     row assumes no cancelling bulk counterterm (DT-YM); Planckian for the water-density cut: PASS
 ALL [B] PASS: bh_hawking_routes

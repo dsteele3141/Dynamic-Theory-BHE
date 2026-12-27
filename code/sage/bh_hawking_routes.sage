@@ -100,7 +100,7 @@ print("[B5] Fermi-Dirac net number flux = mu/2pi (matches the gauge-anomaly flux
 # m_1^2 = m_N^2 + pi^2/L_phys^2 (L_phys = physical axis length, NOT the gravitational regulator L;
 # at fixed m_N, m_1 falls as L_phys grows). DT-YM's separately fitted 95% lower limits (ATLAS
 # alpha_s): L_phys m_N = 1: 2.9 TeV; 3: 3.3; 10: 5.1; 100: 16 TeV; 1e6: 1.6e6 GeV; axis cut at
-# water density: 4e17 GeV. Rows after the first rest on DT-YM's bulk-counterterm assumption.
+# water density: 4e17 GeV. Every row, LM = 1 included, assumes no bulk counterterm cancels DT-YM's dimension-six term.
 # M_BH below is the hole mass.
 Gs = 6.67430e-11; cs = 2.99792458e8; hbs = 1.054571817e-34; kBs = 1.380649e-23
 GeV = 1.602176634e-10                           # J
@@ -121,7 +121,7 @@ TH_sun = hbs*cs^3/(8*pi.n()*Gs*1.98847e30)      # J
 print("     solar mass: m_1 / k_B T_H > %.3e  (suppression exp(-that))" % (2.9e3*GeV/TH_sun))
 assert 2.9e3*GeV/TH_sun > 1e20
 print("[B6] truncated DT: no partner channel among the retained fields. Relaxed (conditional benchmark):")
-print("     k_B T_H reaches the LM = 1 bound at ~3.65e9 g, ~20 s before the end (Carr eq. 3.6); rows")
-print("     after LM = 1 assume DT-YM's bulk counterterm; Planckian for the water-density cut: PASS")
+print("     k_B T_H reaches the LM = 1 bound at ~3.65e9 g, ~20 s before the end (Carr eq. 3.6); every")
+print("     row assumes no cancelling bulk counterterm (DT-YM); Planckian for the water-density cut: PASS")
 
 print("ALL [B] PASS: bh_hawking_routes")
