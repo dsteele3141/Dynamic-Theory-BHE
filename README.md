@@ -1,13 +1,18 @@
 # Dynamic-Theory-BHE
 
 Code for the paper **"Black hole thermodynamics in Dynamic Theory: Hawking radiation, the
-generalised second law and the information paradox"** (D. Steele, 2026; preprint on Preprints.org,
-DOI to follow). Selected steps of each result in the paper and its Supplementary Materials are
+generalised second law and the information paradox"** (D. Steele, 2026; Preprints.org,
+doi:[10.20944/preprints202612.3299.v1](https://doi.org/10.20944/preprints202612.3299.v1)). Selected steps of each result in the paper and its Supplementary Materials are
 checked in the SageMath scripts here, and selected mathematical statements are proved in Lean 4.
 The Supplementary Materials' code index maps each check block, by tag such as `[C4d]` or `[I2]`,
 to the files here.
 
-**Status:** release `v1` is the version cited by the paper.
+**Status:** release `v1` is the version cited by the paper; later commits add the web pages and the DOI.
+
+**Web pages** (`webpages/`, served at
+<https://dsteele3141.github.io/Dynamic-Theory-BHE/webpages/>): the paper and the Supplementary Materials as web
+pages, with links to the code; a code map; and an Explainer that ties each step of the paper to the
+Supplementary Materials and the code, at three reading levels. Generated; text CC BY 4.0.
 
 ## Contents
 
